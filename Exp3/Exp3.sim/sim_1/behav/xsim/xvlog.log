@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/XilinxData/ComputerArchitecture/Exp3/Exp3.srcs/sources_1/new/cache_4_way_a.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_4_way_a
+WARNING: [VRFC 10-3380] identifier 'ADDR_BITS' is used before its declaration [D:/XilinxData/ComputerArchitecture/Exp3/Exp3.srcs/sources_1/new/cache_4_way_a.v:31]
+WARNING: [VRFC 10-3380] identifier 'TAG_BITS' is used before its declaration [D:/XilinxData/ComputerArchitecture/Exp3/Exp3.srcs/sources_1/new/cache_4_way_a.v:43]
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/XilinxData/ComputerArchitecture/Exp3/code/sim/cache_sim.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cache_sim

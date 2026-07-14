@@ -1,0 +1,26 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+D:/XilinxData/ComputerArchitecture/Exp5/Exp5.gen/sources_1/ip/divider/sim/divider.vhd,1779694676,vhdl,,,,divider,,,,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/Exp5.gen/sources_1/ip/multiplier/sim/multiplier.vhd,1779694677,vhdl,,,,multiplier,,,,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/Exp5.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/auxillary/debug_clk.v,1628262876,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/sim/core_sim.v,,debug_clk,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/common/MUX2T1_32.v,1630067388,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/common/MUX8T1_32.v,,MUX2T1_32,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/common/MUX8T1_32.v,1629277154,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/RAM_B.v,,MUX8T1_32,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/common/REG32.v,1630067401,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/REG_ID.v,,REG32,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/common/add_32.v,1630067407,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/common/cmp_32.v,,add_32,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/common/cmp_32.v,1628609816,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/auxillary/debug_clk.v,,cmp_32,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/CtrlUnit.v,1632032083,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_ALU.v,,CtrlUnit,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_ALU.v,1779692634,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_div.v,,FU_ALU,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_div.v,1779693249,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_jump.v,,FU_div,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_jump.v,1779954550,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_mem.v,,FU_jump,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_mem.v,1779694664,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_mul.v,,FU_mem,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/FU_mul.v,1779693054,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/ImmGen.v,,FU_mul,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/ImmGen.v,1779690316,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/common/MUX2T1_32.v,,ImmGen,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/RAM_B.v,1779694883,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/common/REG32.v,,RAM_B,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/REG_ID.v,1632027243,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/ROM_D.v,,REG_ID,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/ROM_D.v,1779694852,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/RV32core.v,,ROM_D,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/RV32core.v,1779952432,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/core/Regs.v,,RV32core,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/core/Regs.v,1629993973,verilog,,D:/XilinxData/ComputerArchitecture/Exp5/code/common/add_32.v,,Regs,,,../../../../code/auxillary,,,,,
+D:/XilinxData/ComputerArchitecture/Exp5/code/sim/core_sim.v,1629997904,verilog,,,,core_sim,,,../../../../code/auxillary,,,,,

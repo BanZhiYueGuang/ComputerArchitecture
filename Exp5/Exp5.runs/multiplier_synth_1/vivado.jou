@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Wed May 27 21:39:03 2026
+# Process ID         : 13560
+# Current directory  : D:/XilinxData/ComputerArchitecture/Exp5/Exp5.runs/multiplier_synth_1
+# Command line       : vivado.exe -log multiplier.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source multiplier.tcl
+# Log file           : D:/XilinxData/ComputerArchitecture/Exp5/Exp5.runs/multiplier_synth_1/multiplier.vds
+# Journal file       : D:/XilinxData/ComputerArchitecture/Exp5/Exp5.runs/multiplier_synth_1\vivado.jou
+# Running On         : LAPTOP-6I7OJEUU
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 22631
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i9-13980HX
+# CPU Frequency      : 2419 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 32
+# Host memory        : 16779 MB
+# Swap memory        : 9803 MB
+# Total Virtual      : 26583 MB
+# Available Virtual  : 10124 MB
+#-----------------------------------------------------------
+source multiplier.tcl -notrace

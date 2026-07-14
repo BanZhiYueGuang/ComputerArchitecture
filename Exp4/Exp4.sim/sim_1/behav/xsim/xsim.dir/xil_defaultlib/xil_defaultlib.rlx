@@ -1,0 +1,12 @@
+0.7
+2020.2
+Nov  8 2024
+22:36:57
+D:/XilinxData/ComputerArchitecture/Exp4/Exp4.sim/sim_1/behav/xsim/glbl.v,1529022455,verilog,,,,glbl,,,,,,,,
+D:/XilinxData/ComputerArchitecture/Exp4/code/cache/addr_define.vh,1630841752,verilog,,,,,,,,,,,,
+D:/XilinxData/ComputerArchitecture/Exp4/code/cache/cache.v,1630841847,verilog,,D:/XilinxData/ComputerArchitecture/Exp4/code/cache/cmu.v,D:/XilinxData/ComputerArchitecture/Exp4/code/cache/addr_define.vh,cache,,,../../../../code/auxillary;../../../../code/cache,,,,,
+D:/XilinxData/ComputerArchitecture/Exp4/code/cache/cmu.v,1778417153,verilog,,D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/cmu_sim.v,D:/XilinxData/ComputerArchitecture/Exp4/code/cache/addr_define.vh,cmu,,,../../../../code/auxillary;../../../../code/cache,,,,,
+D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/cmu_sim.v,1630842840,verilog,,D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/data_ram.v,,cmu_sim,,,../../../../code/auxillary;../../../../code/cache,,,,,
+D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/data_ram.v,1778903214,verilog,,D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/inst.v,,data_ram,,,../../../../code/auxillary;../../../../code/cache,,,,,
+D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/inst.v,1628581609,verilog,,D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/sim_top.v,,inst,,,../../../../code/auxillary;../../../../code/cache,,,,,
+D:/XilinxData/ComputerArchitecture/Exp4/code/cache/sim/sim_top.v,1630842833,verilog,,,,sim_top,,,../../../../code/auxillary;../../../../code/cache,,,,,
